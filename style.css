@@ -57,3 +57,50 @@
 .water-detail .detail-tick.target:not(.active){outline-color:#54a4a7}
 footer{max-width:430px;margin:auto;font-weight:500;letter-spacing:.02em}
 .lead-banner{background:linear-gradient(100deg,#eee1f8,#e1f3f1);border:1px solid #e8dceb;border-radius:16px;color:#513773;text-align:center;font-size:14px;font-weight:700;line-height:1.4;padding:13px 12px;margin-top:-6px}
+
+/* Three participants and workout types. */
+.people{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.person{padding:12px 9px}
+.person.lilac{background:#efe6f9;border-color:#e7d9f3}
+.person.aqua{background:#e5f5f3;border-color:#d8edeb}
+.person.peach{background:#f8eee3;border-color:#f1e2d1}
+.person.lilac .avatar,.person.lilac .mini-bar i.on{background:#72549b;color:white}
+.person.aqua .avatar,.person.aqua .mini-bar i.on{background:#36787a;color:white}
+.person.peach .avatar,.person.peach .mini-bar i.on{background:#a36647;color:white}
+.person.peach .mini-bar i:not(.on){background:#e9d8c8}
+.person.lilac .mini-bar i:not(.on){background:#d8cbea}
+.person.aqua .mini-bar i:not(.on){background:#c9e5e3}
+.person .person-name{font-size:12px}
+.person .avatar{width:23px;height:23px;font-size:11px}
+.person .person-stat{font-size:28px}
+.person .person-stat small{font-size:13px}
+.person .mini-bar{gap:3px}
+.person-caption{line-height:1.4}
+.workout-row{display:flex;align-items:center;gap:8px}
+.workout-row .habit{flex:1;min-width:0}
+.workout-select{font:inherit;font-size:12px;background:#f2eaf9;color:#513773;border:1px solid #e3d5ee;border-radius:10px;padding:8px 4px;min-height:38px;width:43%;max-width:180px;min-width:0}
+.workout-select:focus-visible{outline:2px solid #72549b;outline-offset:2px}
+#week-totals,#overall-totals{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#week-totals .stat-card,#overall-totals .stat-card{padding:11px 8px}
+#week-totals .stat-big{font-size:clamp(16px,4.5vw,31px);letter-spacing:-.6px}
+#overall-totals .stat-value{font-size:clamp(15px,4.1vw,25px)}
+#overall-totals .stat-unit,#week-totals .stat-unit{font-size:10px}
+.stat-card.peach{background:#f8eee3;border:1px solid #f1e2d1}
+.peach-key,.peach-bar{background:#c58b69}
+.week-bars{gap:3px}
+.week-bar{width:min(12px,27%)}
+.streak-row,.streak-head{gap:4px}
+.streak-cell:nth-child(4) strong{color:#a36647}
+.streak-title{font-size:12px}
+.breakdown-tabs{margin:0}
+.breakdown-list{display:grid;gap:12px}
+.breakdown-label{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:14px}
+.breakdown-track{height:8px;background:#f2eaf7;border-radius:10px;overflow:hidden;margin-top:6px}
+.breakdown-bar{height:100%;background:#ac90cc;border-radius:10px}
+.goal-settings{border-top:1px solid var(--border);margin-top:15px;padding-top:14px}
+.goal-settings h3{font-size:15px;margin:0 0 8px}
+.goal-schedule{display:grid;gap:5px;font-size:13px;color:var(--muted);margin-bottom:12px}
+.goal-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:10px}
+.goal-fields select{font:inherit;color:var(--ink);background:#fff;border:1px solid #d8cee3;border-radius:10px;padding:10px;min-height:46px;min-width:0;width:100%}
+@media(min-width:600px){.person{padding:16px}.person .person-name{font-size:14px}.person .avatar{width:27px;height:27px}.person .person-stat{font-size:34px}}
+@media(max-width:360px){.person{padding:10px 7px}.person .avatar{display:none}.person .person-stat{font-size:25px}.stat-name{font-size:12px}.workout-select{width:44%}}

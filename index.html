@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#faf7fc"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css?v=5">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css?v=6">
 <title>75 Together</title>
 </head>
 <body>
@@ -34,7 +34,10 @@
 </div>
 <div class="panel calendar"><div class="section-head"><h2>75-day calendar</h2><span>Tap a day</span></div><div id="calendar-tabs" class="tabs"></div><div id="calendar-grid"></div>
 <div class="legend"><span><i class="empty"></i> Not yet</span><span><i class="partial"></i> Partial</span><span><i class="full"></i> Complete</span></div></div>
-<div class="panel settings"><h2>Challenge settings</h2><form id="start-form"><label for="start-date">Start date</label><div class="settings-row"><input id="start-date" type="date" required><button class="secondary" type="submit">Save</button></div><p class="footnote" id="settings-help"></p></form><details><summary>Add to your home screen</summary><p>On iPhone, open this page in Safari, tap Share, then Add to Home Screen. You can open it just like an app.</p></details></div>
+<div class="panel settings"><h2>Challenge settings</h2><form id="start-form"><label for="start-date">Start date</label><div class="settings-row"><input id="start-date" type="date" required><button class="secondary" type="submit">Save</button></div><p class="footnote" id="settings-help"></p></form>
+<div class="goal-settings"><h3>Workout goals</h3><div id="goal-schedule" class="goal-schedule"></div>
+<form id="goal-form"><div class="goal-fields"><label>Effective date<input id="goal-date" type="date" required></label><label>Minutes per workout<select id="goal-minutes" required><option>5</option><option>10</option><option>15</option><option>20</option><option>25</option><option selected>30</option><option>35</option><option>40</option><option>45</option><option>50</option><option>55</option><option>60</option></select></label></div><button class="secondary" type="submit">Save future goal</button><p class="footnote">Only future dates can be changed.</p></form>
+</div><details><summary>Add to your home screen</summary><p>On iPhone, open this page in Safari, tap Share, then Add to Home Screen. You can open it just like an app.</p></details></div>
 </div>
 <div id="progress-view" class="view-content" hidden>
 <section class="panel progress-panel">
@@ -49,6 +52,14 @@
 <p class="footnote">Completion counts habits due through today. Exercise totals include recorded minutes only.</p>
 </section>
 <section class="panel progress-panel">
+<h2>My workouts</h2>
+<div id="breakdown-users" class="tabs breakdown-tabs"></div>
+<div class="tabs breakdown-tabs"><button id="breakdown-week" type="button" aria-pressed="false">This week</button><button id="breakdown-all" type="button" aria-pressed="true">Entire challenge</button></div>
+<div class="stats-pair breakdown-summary"><div class="stat-card lilac"><div id="breakdown-total" class="stat-big">0</div><div class="stat-unit">Completed workouts</div></div><div class="stat-card aqua"><div id="breakdown-minutes" class="stat-big">0 min</div><div class="stat-unit">Recorded exercise</div></div></div>
+<div id="breakdown-list" class="breakdown-list"></div>
+<p class="footnote">Only workouts meeting the minimum count by type. Total minutes include shorter sessions.</p>
+</section>
+<section class="panel progress-panel">
 <h2>Habit streaks</h2>
 <p class="footnote">Current and longest consecutive days for each habit.</p>
 <div id="streak-head" class="streak-head"></div>
@@ -59,5 +70,5 @@
 <div id="toast" role="status" aria-live="polite" hidden></div>
 </main>
 <footer>Show up for yourself. Show up for each other.</footer>
-<script src="config.js"></script><script src="app.js?v=5"></script>
+<script src="config.js"></script><script src="app.js?v=6"></script>
 </body></html>
